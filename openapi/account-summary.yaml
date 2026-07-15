@@ -1,10 +1,14 @@
 ﻿openapi: 3.1.0
 info:
   title: Account Summary API
-  version: 2.0.0
+  version: 2.1.0-draft
 paths:
   /api/account/v2/summary:
     get:
       x-jira: SAM1-2
-      summary: Blocks KAN-1 until profileTabs is stable
+      x-blocks:
+        - KAN-1
+        - SAM1-6
+        - KAN-6
+      summary: Account summary with profileTabs contract
 
